@@ -3,571 +3,971 @@
 
 <head>
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Srinath | portfolio</title>
-    <link rel="icon" href="img/Icon.ico" type="image/x-icon" />
-    <!-- Bootstrap -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" />
-    <link href="ionicons/css/ionicons.min.css" rel="stylesheet" />
-    <link href="css/animate.min.css" rel="stylesheet" />
-    <link href="css/aos.css" rel="stylesheet" />
-    <!-- main style -->
+    <title>Sai Srinath Devarapalli — Software Engineer | Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Sai Srinath Devarapalli, Software Engineer (Assistant System Engineer L2) at Capsitech IT Services building enterprise accounting and CRM applications with C#, ASP.NET Core, React, TypeScript, and MongoDB." />
+    <meta name="author" content="Sai Srinath Devarapalli" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#3a5c5d" />
+    <link rel="canonical" href="https://srinath41.github.io/portfolio/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sai Srinath Devarapalli — Software Engineer | Full-Stack Developer" />
+    <meta property="og:description" content="Full-stack Software Engineer at Capsitech IT Services working on UK accounting and CRM workflows with C#, ASP.NET Core, React, TypeScript, and MongoDB." />
+    <meta property="og:url" content="https://srinath41.github.io/portfolio/" />
+    <meta property="og:image" content="https://srinath41.github.io/portfolio/img/cropped_circle_image%20(1).png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Sai Srinath Devarapalli — Software Engineer | Full-Stack Developer" />
+    <meta name="twitter:description" content="Full-stack Software Engineer at Capsitech IT Services working on enterprise accounting and CRM applications." />
+    <meta name="twitter:image" content="https://srinath41.github.io/portfolio/img/cropped_circle_image%20(1).png" />
+
+    <!-- Favicons -->
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="img/Icon.ico" type="image/x-icon" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+    <!-- Main Stylesheet -->
     <link href="css/style.css" rel="stylesheet" />
-    <!-- vercel-insights -->
-    <script defer src="https://cdn.vercel-insights.com/v1/script.debug.js"></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sai Srinath Devarapalli",
+        "jobTitle": "Software Engineer",
+        "url": "https://srinath41.github.io/portfolio/",
+        "email": "mailto:devarapallisrinath8@gmail.com",
+        "telephone": "+916303626708",
+        "image": "https://srinath41.github.io/portfolio/img/cropped_circle_image%20(1).png",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jodhpur",
+            "addressRegion": "Rajasthan",
+            "addressCountry": "IN"
+        },
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Capsitech IT Services"
+        },
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "NRI Institute of Technology"
+        },
+        "sameAs": [
+            "https://linkedin.com/in/srinathdevarapalli",
+            "https://github.com/srinath41",
+            "https://leetcode.com/u/srinathdev/"
+        ]
+    }
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJRDX7H6N9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-JJRDX7H6N9');
+    </script>
 </head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JJRDX7H6N9"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-JJRDX7H6N9');
-</script>
 
 <body>
-    <!-- Preloader -->
-    <div id="preloader">
-        <div id="status">
-            <div class="preloader" aria-busy="true" aria-label="Loading, please wait." role="progressbar"></div>
-        </div>
-    </div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- header -->
-    <header class="navbar-fixed-top">
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#skill">Skill</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+    <!-- Header -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-inner">
+            <a href="#home" class="nav-brand" aria-label="Sai Srinath Devarapalli Home">
+                <img src="img/Icon.ico" class="brand-mark-img" width="32" height="32" alt="" aria-hidden="true" />
+                <span>Sai Srinath</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <line x1="3" y1="12" x2="21" y2="12" />
+                    <line x1="3" y1="18" x2="21" y2="18" />
+                </svg>
+            </button>
+
+            <nav aria-label="Primary navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <!-- home -->
-    <div class="section" id="home" data-stellar-background-ratio="0.5">
-        <div class="container">
-            <div class="disply-table">
-                <div class="table-cell" data-aos="fade-up" data-aos-delay="0">
-                    <h4>Sai Srinath Devarapalli</h4>
-                    <h1>Software Developer</h1>
-                    <!-- Summary line added from resume -->
-                    <p class="hero-summary">Full-Stack Engineer · ASP.NET Core · React.js · MongoDB</p>
-                    <div id="herobtn">
-                        <div class="resumediv" id="resumediv">
-                            <a class="resume" id="resume" href="Srinath_Software_Engineer.pdf" target="_blank">View Resume</a>
-                        </div>
-                        <div class="resumediv" id="githubdiv">
-                            <a class="resume" id="github" href="https://github.com/srinath41" target="_blank">GitHub</a>
-                        </div>
+    <main id="main-content">
+        <!-- Hero -->
+        <section class="hero" id="home" aria-labelledby="hero-heading">
+            <div class="container hero-grid">
+                <div>
+                    <div class="hero-meta">
+                        <span>Software Engineer</span>
+                        <span class="hero-meta-sep" aria-hidden="true">|</span>
+                        <span>Full-Stack Developer</span>
                     </div>
-                </div>
-                <div id="profilediv">
-                    <a href="https://www.linkedin.com/in/srinathdevarapalli" target="_blank">
-                        <img src="img/cropped_circle_image (1).png" width="400" class="img-responsive" id="profilepic"
-                            alt="" align="right" data-aos="fade-right" data-aos-delay="0" />
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- skill — updated to match resume: added C, Redis -->
-    <div class="section" id="skill">
-        <div class="container" id="skill-container">
-            <div class="col-md-12">
-                <h4 class="sub-heading">01</h4>
-                <h1 class="size-50">My Skills</h1>
-                <div class="h-50"></div>
-            </div>
-            <section class="Skills">
-                <div class="container-skill">
-                    <div class="mainSkill">
-                        <div class="front">
-                            <h2>Frontend</h2>
-                            <div class="box">
-                                <div class="frontSkill"><img src="img/icons/html_html5_icon.png" alt=""> HTML</div>
-                                <div class="frontSkill"><img src="img/icons/css3_css_file_development_icon.png" alt=""> CSS</div>
-                                <div class="frontSkill"><img src="img/icons/javascript_icon.png" alt=""> JavaScript</div>
-                                <div class="frontSkill"><img src="img/icons/typescript.png" alt=""> TypeScript</div>
-                                <div class="frontSkill"><img src="img/icons/react native_react_icon.png" alt=""> React.js</div>
-                                <div class="frontSkill"><img src="img/icons/bootstrap_icon.png" alt=""> Bootstrap</div>
-                                <div class="frontSkill"><img src="img/icons/Tailwindcss.png" alt=""> TailwindCSS</div>
-                            </div>
-                        </div>
-                        <div class="back">
-                            <h2>Backend</h2>
-                            <div class="box">
-                                <div class="backSkill"><img src="img/icons/java.png" alt=""> Java</div>
-                                <div class="backSkill"><img src="img/icons/Csharp.png" alt=""> C#</div>
-                                <div class="backSkill"><img src="img/icons/python_icon.png" alt=""> Python</div>
-                                <div class="backSkill"><img src="img/icons/django-logo-icon.png" alt=""> Django</div>
-                                <div class="backSkill"><img src="img/icons/web.png" alt=""> ASP.NET Core</div>
-                                <div class="backSkill"><img src="img/icons/mongodb_icon.png" alt=""> MongoDB</div>
-                                <div class="backSkill"><img src="img/icons/mysql_icon.png" alt=""> MySQL</div>
-                                <div class="backSkill"><img src="img/icons/redis.png" alt=""> Redis</div>
-                            </div>
-                        </div>
-                        <div class="tools">
-                            <h2>Tools & Services</h2>
-                            <div class="box">
-                                <div class="toolsSkill"><img src="img/icons/git_icon.png" alt=""> Git</div>
-                                <div class="toolsSkill"><img src="img/icons/github_icon.png" alt=""> GitHub</div>
-                                <div class="toolsSkill"><img src="img/icons/vscode_fill_icon.png" alt=""> VS Code</div>
-                                <div class="toolsSkill"><img src="img/icons/VStudio.png" alt=""> Visual Studio</div>
-                                <div class="toolsSkill"><img src="img/icons/canva-icon-512x512-q41pwse8.png" alt=""> Canva</div>
-                                <div class="toolsSkill"><img src="img/icons/figma_icon.png" alt=""> Figma</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>
-
-        <!-- experience — updated bullet content to match resume -->
-        <div class="section" id="experience">
-            <div class="container">
-                <div class="col-md-12">
-                    <h4 class="sub-heading">02</h4>
-                    <h1 class="size-50">My Experience</h1>
-                    <div class="h-50"></div>
-                </div>
-                <div class="col-md-12">
-                    <ul class="timeline">
-                        <li class="timeline-event" data-aos="fade-up">
-                            <label class="timeline-event-icon"></label>
-                            <div class="timeline-event-copy">
-                                <p class="timeline-event-thumbnail">Jan 2025 – Present</p>
-                                <h3>Capsitech IT Services</h3>
-                                <h4 class="sub-heading">Assistant System Engineer · Jodhpur, Rajasthan</h4>
-                                <p>
-                                    • Working on modules for <strong>Acting Office</strong>, a UK-based accounting and CRM platform, using <strong>ASP.NET Core Web API</strong> and <strong>React.js</strong>.<br><br>
-                                    • Delivered <strong>dashboard APIs</strong> using MongoDB aggregation pipelines to display billing and operational data in real time.<br><br>
-                                    • Contributed to <strong>API development, database integration, testing, and feature enhancements</strong> across 3+ accounting and CRM modules.<br><br>
-                                    • Collaborated with frontend and QA teams during <strong>Agile sprints</strong> to deliver stable and production-ready features.
-                                </p>
-                            </div>
-                        </li>
-                        <li class="timeline-event" data-aos="fade-up">
-                            <label class="timeline-event-icon"></label>
-                            <div class="timeline-event-copy">
-                                <p class="timeline-event-thumbnail">May 2024 – Jul 2024</p>
-                                <h3>Wipro Talent Next</h3>
-                                <h4 class="sub-heading">Full Stack Internship</h4>
-                                <p>
-                                    • Gained hands-on experience with <strong>Java, HTML, CSS, and JavaScript</strong>.<br>
-                                    • Enhanced problem-solving skills through milestone assessments, achieving a <strong>90% result</strong>.<br>
-                                    • Successfully completed the course and received a certificate in <strong>Full Stack Development</strong>.
-                                </p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <!-- projects — updated to match resume project list & details -->
-        <div class="section" id="projects">
-            <div class="container">
-                <div class="col-md-12">
-                    <h4 class="sub-heading">03</h4>
-                    <h1 class="size-50">My <br /> Projects</h1>
-                </div>
-                <div class="main-container portfolio-inner clearfix">
-                    <div class="portfolio-div">
-                        <div class="portfolio">
-                            <div class="categories-grid wow fadeInLeft">
-                                <nav class="categories">
-                                    <ul class="portfolio_filter">
-                                        <li><a href="" class="active" data-filter="*">All</a></li>
-                                        <li><a href="" data-filter=".web-Dev">Web Development</a></li>
-                                        <li><a href="" data-filter=".Ml">AI & DL</a></li>
-                                    </ul>
-                                </nav>
-                            </div>
-
-                            <div class="no-padding portfolio_container clearfix" data-aos="fade-up">
-
-                                <!-- Inspectra -->
-                                <div class="col-md-4 col-sm-6 ads web-Dev Ml">
-                                    <div class="portfolio_item project-card" data-project="inspectra-web" onclick="openProjectModal(this)">
-                                        <img src="img/portfolio/inspectra-1.png" alt="Inspectra" class="img-responsive" />
-                                        <div class="portfolio_item_hover">
-                                            <div class="portfolio-border clearfix">
-                                                <div class="item_info">
-                                                    <span>Inspectra - AI Code Review Platform</span>
-                                                    <em>ASP.NET Core · React.js · MongoDB · FastAPI · GPT-4o</em>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Plant Disease -->
-                                <div class="col-md-4 col-sm-6 ads Ml">
-                                    <div class="portfolio_item project-card" data-project="plant-disease" onclick="openProjectModal(this)">
-                                        <img src="img/portfolio/PlantDoc.png" alt="Plant Disease" class="img-responsive" />
-                                        <div class="portfolio_item_hover">
-                                            <div class="portfolio-border clearfix">
-                                                <div class="item_info">
-                                                    <span>Plant Disease Detection System</span>
-                                                    <em>Python · TensorFlow · CNN · Flask</em>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Team PM — updated with JWT/RBAC from resume -->
-                                <div class="col-md-4 col-sm-6 web-Dev">
-                                    <div class="portfolio_item project-card" data-project="team-pm" onclick="openProjectModal(this)">
-                                        <img src="img/portfolio/PMSystem2.png" alt="Team PM" class="img-responsive" style="border: 1px solid #ddd;" />
-                                        <div class="portfolio_item_hover">
-                                            <div class="portfolio-border clearfix">
-                                                <div class="item_info">
-                                                    <span>Team Project Management System</span>
-                                                    <em>ASP.NET Core · React.js · JWT · MongoDB</em>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Little Lemon — updated description from resume -->
-                                <div class="col-md-4 col-sm-6 web-Dev">
-                                    <div class="portfolio_item project-card" data-project="littlelemon" onclick="openProjectModal(this)">
-                                        <img src="img/portfolio/littlelemon.png" alt="Little Lemon" class="img-responsive" />
-                                        <div class="portfolio_item_hover">
-                                            <div class="portfolio-border clearfix">
-                                                <div class="item_info">
-                                                    <span>Little Lemon Restaurant App</span>
-                                                    <em>Python · Django · HTML · CSS · JavaScript</em>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Word World -->
-                                <div class="col-md-4 col-sm-6 web-Dev">
-                                    <div class="portfolio_item project-card" data-project="wordworld" onclick="openProjectModal(this)">
-                                        <img src="img/portfolio/wordworld.png" alt="Word World" class="img-responsive" />
-                                        <div class="portfolio_item_hover">
-                                            <div class="portfolio-border clearfix">
-                                                <div class="item_info">
-                                                    <span>Word-World — Web Dictionary</span>
-                                                    <em>Python · Django · JSON · HTML · CSS · JavaScript</em>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- ViewQuest -->
-                                <div class="col-md-4 col-sm-6 ads web-Dev">
-                                    <div class="portfolio_item project-card" data-project="viewquest" onclick="openProjectModal(this)">
-                                        <img src="img/portfolio/quest.png" alt="ViewQuest" class="img-responsive" />
-                                        <div class="portfolio_item_hover">
-                                            <div class="portfolio-border clearfix">
-                                                <div class="item_info">
-                                                    <span>View-Quest — Frontend Quiz App</span>
-                                                    <em>HTML · CSS · JavaScript · Bootstrap</em>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- WeatherApp -->
-                                <div class="col-md-4 col-sm-6 ads web-Dev">
-                                    <div class="portfolio_item project-card" data-project="weatherapp" onclick="openProjectModal(this)">
-                                        <img src="img/portfolio/WeatherApp.png" alt="WeatherApp" class="img-responsive" />
-                                        <div class="portfolio_item_hover">
-                                            <div class="portfolio-border clearfix">
-                                                <div class="item_info">
-                                                    <span>WeatherApp</span>
-                                                    <em>HTML · CSS · JavaScript · React.js · OpenWeatherMap API</em>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- ===== PROJECT MODAL (multi-screenshot carousel) ===== -->
-        <div id="projectModal" class="project-modal">
-            <div class="project-modal-content">
-                <button class="close-project-modal" onclick="closeProjectModal()" aria-label="Close">&times;</button>
-
-                <div class="modal-project-body">
-                    <!-- LEFT: image carousel -->
-                    <div class="project-modal-image">
-                        <div class="carousel-wrapper">
-                            <div class="carousel-track" id="carouselTrack"></div>
-                            <!-- dots -->
-                            <div class="carousel-dots" id="carouselDots"></div>
-                            <!-- arrows -->
-                            <button class="carousel-arrow carousel-prev" id="carouselPrev" aria-label="Previous">&#8592;</button>
-                            <button class="carousel-arrow carousel-next" id="carouselNext" aria-label="Next">&#8594;</button>
-                        </div>
+                    <p class="hero-name">
+                        Sai Srinath Devarapalli <span>· Assistant System Engineer L2, Capsitech IT Services</span>
+                    </p>
+                    <h1 class="hero-title" id="hero-heading">Building Reliable Software. Exploring What's Next.</h1>
+                    <div class="hero-lead">
+                        <p>I'm a Software Engineer specializing in full-stack application development, with professional experience building enterprise accounting and CRM applications using C#, ASP.NET Core, React, TypeScript and MongoDB.</p>
+                        <p>Currently working at Capsitech, contributing to a UK-focused accounting software platform. My experience spans backend API development, data-driven dashboards and accounting workflows.</p>
+                        <p>I'm continuously strengthening my Python skills and exploring how AI capabilities can complement my existing software engineering stack.</p>
                     </div>
 
-                    <!-- RIGHT: details -->
-                    <div class="project-modal-details">
-                        <span class="modal-project-tag" id="modalProjectTag"></span>
-                        <h2 id="modalProjectTitle"></h2>
-                        <p id="modalProjectDescription" class="project-description"></p>
+                    <div class="hero-actions">
+                        <a class="btn btn--primary" href="#projects">
+                            <span>View Projects</span>
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </a>
+                        <a class="btn btn--secondary" href="Srinath_Software_Engineer.pdf" download="Sai_Srinath_Devarapalli_Resume.pdf">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                <polyline points="7 10 12 15 17 10" />
+                                <line x1="12" y1="15" x2="12" y2="3" />
+                            </svg>
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
 
-                        <div class="project-technologies">
-                            <h4>Technologies</h4>
-                            <div id="modalProjectTech" class="tech-tags"></div>
-                        </div>
-
-                        <div class="project-highlights">
-                            <h4>Key Features</h4>
-                            <ul id="modalProjectFeatures"></ul>
-                        </div>
-
-                        <div class="project-links">
-                            <a id="modalProjectGithub" href="#" target="_blank" class="btn btn-project-github">
-                                <i class="ion-social-github"></i> GitHub
-                            </a>
-                            <a id="modalProjectLink" href="#" target="_blank" class="btn btn-project-link">
-                                <i class="ion-link"></i> Live Demo
-                            </a>
-                        </div>
+                    <div class="hero-socials" aria-label="Direct profiles and email">
+                        <a class="hero-social-link" href="https://github.com/srinath41" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a class="hero-social-link" href="https://linkedin.com/in/srinathdevarapalli" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a class="hero-social-link" href="mailto:devarapallisrinath8@gmail.com">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            <span>devarapallisrinath8@gmail.com</span>
+                        </a>
                     </div>
                 </div>
-            </div>
-        </div>
-        <!-- ===== END PROJECT MODAL ===== -->
 
-        <!-- certifications -->
-        <div class="section" id="certifications">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12 text-left">
-                        <h4 class="sub-heading">04</h4>
-                        <h1 class="size-50">My <br /> Certifications</h1>
+                <div class="hero-portrait-wrap">
+                    <div class="hero-portrait">
+                        <img src="img/cropped_circle_image (1).png" width="320" height="320" alt="Portrait of Sai Srinath Devarapalli, Software Engineer" loading="eager" />
                     </div>
-                </div>
-                <div class="main-container portfolio-inner clearfix">
-                    <div class="portfolio-div">
-                        <div class="portfolio">
-                            <div class="no-padding portfolio_container clearfix" data-aos="fade-up">
-                                <div class="row">
-                                    <div class="col-md-4 col-sm-6">
-                                        <a href="https://coursera.org/share/88c665c7e8247d14c9ad0a82a49e63b9" target="_blank" class="portfolio_item">
-                                            <img src="img/certifications/DjangoCE.jpg" alt="Django Framework Certification" class="img-responsive" />
-                                            <div class="portfolio_item_hover">
-                                                <div class="portfolio-border clearfix">
-                                                    <div class="item_info">
-                                                        <span>Django Web Framework</span>
-                                                        <em>Coursera — Meta</em>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </a>
-                                    </div>
-                                    <div class="col-md-4 col-sm-6">
-                                        <a href="https://lnkd.in/gApFGHzG" target="_blank" class="portfolio_item">
-                                            <img src="img/certifications/LinkedIn Learning Certificate Generative AI.jpg" alt="Generative AI" class="img-responsive" />
-                                            <div class="portfolio_item_hover">
-                                                <div class="portfolio-border clearfix">
-                                                    <div class="item_info">
-                                                        <span>Generative AI Fundamentals</span>
-                                                        <em>LinkedIn Learning — Microsoft</em>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </a>
-                                    </div>
-                                    <div class="col-md-4 col-sm-6">
-                                        <a href="https://www.udemy.com/certificate/UC-3a0870a1-779d-4298-8cf8-32b36b053e86/" target="_blank" class="portfolio_item">
-                                            <img src="img/certifications/udemyGit.jpg" alt="Git Essentials" class="img-responsive" />
-                                            <div class="portfolio_item_hover">
-                                                <div class="portfolio-border clearfix">
-                                                    <div class="item_info">
-                                                        <span>Git Essentials</span>
-                                                        <em>Udemy — Telusko</em>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </a>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col-md-4 col-sm-6">
-                                        <a href="#" target="_blank" class="portfolio_item">
-                                            <img src="img/certifications/Wipro TalentNext  Java Full Stack.jpg" alt="Full Stack Development" class="img-responsive" />
-                                            <div class="portfolio_item_hover">
-                                                <div class="portfolio-border clearfix">
-                                                    <div class="item_info">
-                                                        <span>Full Stack Development (Java)</span>
-                                                        <em>Wipro TalentNext</em>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- LeetCode achievement note from resume -->
-                <div class="col-md-12" style="margin-top:20px;" data-aos="fade-up">
-                    <p class="cert-achievement">
-                        <i class="ion-code" style="color:#467998;margin-right:8px;"></i>
-                        Solved <strong>100+ problems</strong> on LeetCode · Earned the <strong>100 Days Badge</strong>
+                    <p class="hero-location">
+                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Jodhpur, Rajasthan, India</span>
                     </p>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- education -->
-        <div class="section" id="education">
+        <!-- Experience -->
+        <section class="section section--subtle" id="experience" aria-labelledby="experience-heading">
             <div class="container">
-                <div class="col-md-12">
-                    <h4 class="sub-heading">05</h4>
-                    <h1 class="size-50">My Education</h1>
-                    <div class="h-50"></div>
+                <div class="section-header">
+                    <p class="section-eyebrow">01 · Career</p>
+                    <h2 class="section-title" id="experience-heading">Professional Experience</h2>
+                    <p class="section-subtitle">Enterprise full-stack application development across CRM billing dashboards and UK accounting report-submission workflows.</p>
                 </div>
-                <div class="col-md-12">
-                    <ul class="timeline">
-                        <li class="timeline-event" data-aos="fade-up">
-                            <label class="timeline-event-icon"></label>
-                            <div class="timeline-event-copy">
-                                <p class="timeline-event-thumbnail">Nov 2021 – May 2025</p>
-                                <h3>NRI Institute of Technology</h3>
-                                <h4 class="sub-heading">B.Tech CSE</h4>
-                                <p><strong>CGPA:</strong> 8.5 / 10</p>
+
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <article class="experience-card">
+                            <div class="experience-top">
+                                <div>
+                                    <h3 class="experience-company">Capsitech IT Services</h3>
+                                    <div class="experience-role-row">
+                                        <span class="experience-role">Assistant System Engineer L2</span>
+                                        <span class="progression-badge">Promoted from L1 (August 2026)</span>
+                                    </div>
+                                </div>
+                                <div class="experience-meta">
+                                    <p class="experience-period">June 2025 – Present</p>
+                                    <p>Jodhpur, Rajasthan, India</p>
+                                </div>
                             </div>
-                        </li>
-                        <li class="timeline-event" data-aos="fade-up" data-aos-delay=".2">
-                            <label class="timeline-event-icon"></label>
-                            <div class="timeline-event-copy">
-                                <p class="timeline-event-thumbnail">May 2021</p>
-                                <h3>Sri Chaitanya Junior College</h3>
-                                <h4 class="sub-heading">Intermediate (Class 12)</h4>
-                                <p><strong>Percentage:</strong> 95.4%</p>
+
+                            <p class="experience-product">
+                                <strong>Product: Acting Office</strong> — accounting and CRM software supporting a UK-based accounting business.
+                            </p>
+
+                            <div class="team-blocks">
+                                <div class="team-block">
+                                    <div class="team-header">
+                                        <h4 class="team-name">CRM Team</h4>
+                                        <span class="team-focus">| Billing Dashboard</span>
+                                    </div>
+                                    <ul class="clean-list">
+                                        <li>Played a major development role in the Billing Dashboard, contributing to billing and operational dashboard functionality.</li>
+                                        <li>Developed backend endpoints using C# and ASP.NET Core Web API.</li>
+                                        <li>Used MongoDB aggregation pipelines to filter, group and prepare billing data for dashboard presentation.</li>
+                                        <li>Integrated API responses with React and TypeScript components.</li>
+                                        <li>Worked with ECharts for dashboard data visualization.</li>
+                                        <li>Contributed to database integration, debugging, testing and feature enhancements.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="team-block">
+                                    <div class="team-header">
+                                        <h4 class="team-name">Tax &amp; Accounts Team</h4>
+                                        <span class="team-focus">| Accounting Reports</span>
+                                    </div>
+                                    <ul class="clean-list">
+                                        <li>Moved to the Tax &amp; Accounts team and contributed to accounting report-submission workflows.</li>
+                                        <li>Worked with reporting concepts including Trial Balances, Accounting Periods, Balance Sheets and financial statements.</li>
+                                        <li>Developed practical familiarity with UK accounting terminology and the FRS 102 financial reporting context.</li>
+                                        <li>Continued application development and enhancements across accounting workflows.</li>
+                                    </ul>
+                                </div>
                             </div>
-                        </li>
-                        <li class="timeline-event" data-aos="fade-up" data-aos-delay=".4">
-                            <label class="timeline-event-icon"></label>
-                            <div class="timeline-event-copy">
-                                <p class="timeline-event-thumbnail">Jun 2018 – May 2019</p>
-                                <h3>Sri Chaitanya High School</h3>
-                                <h4 class="sub-heading">Secondary School Certificate</h4>
-                                <p><strong>CGPA:</strong> 9.0</p>
+
+                            <div class="career-track" aria-label="Career progression at Capsitech IT Services">
+                                <span>Progression:</span>
+                                <span class="career-step">Assistant System Engineer L1 · Jun 2025</span>
+                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12" />
+                                    <polyline points="12 5 19 12 12 19" />
+                                </svg>
+                                <span class="career-step career-step--current">Assistant System Engineer L2 · Aug 2026 – Present</span>
                             </div>
-                        </li>
-                    </ul>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section class="section" id="skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">02 · Capabilities</p>
+                    <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+                    <p class="section-subtitle">Core technologies used in day-to-day enterprise development, alongside project-level exposure and domain familiarity.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h3 class="skill-group-title">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg>
+                            <span>Languages</span>
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">C#</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag skill-tag--note">Python (Fundamentals)</span>
+                            <span class="skill-tag">C</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group-title">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" />
+                                <line x1="3" y1="9" x2="21" y2="9" />
+                                <line x1="9" y1="21" x2="9" y2="9" />
+                            </svg>
+                            <span>Frontend</span>
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                            <span class="skill-tag">Bootstrap</span>
+                            <span class="skill-tag">ECharts</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group-title">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="8" rx="2" />
+                                <rect x="2" y="14" width="20" height="8" rx="2" />
+                                <line x1="6" y1="6" x2="6.01" y2="6" />
+                                <line x1="6" y1="18" x2="6.01" y2="18" />
+                            </svg>
+                            <span>Backend &amp; APIs</span>
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">ASP.NET Core Web API</span>
+                            <span class="skill-tag">REST API Development</span>
+                            <span class="skill-tag">Django</span>
+                            <span class="skill-tag skill-tag--note">FastAPI (Project Exposure)</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group-title">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                            </svg>
+                            <span>Databases</span>
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">SQLite</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group-title">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                            </svg>
+                            <span>Tools &amp; Practices</span>
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">JWT Authentication</span>
+                            <span class="skill-tag">Agile/Scrum</span>
+                            <span class="skill-tag">API Integration</span>
+                            <span class="skill-tag skill-tag--note">Docker (Project Exposure)</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3 class="skill-group-title">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="8" y1="13" x2="16" y2="13" />
+                                <line x1="8" y1="17" x2="14" y2="17" />
+                            </svg>
+                            <span>Domain Knowledge</span>
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">CRM Workflows</span>
+                            <span class="skill-tag">Billing Dashboards</span>
+                            <span class="skill-tag">Accounting Reports</span>
+                            <span class="skill-tag">Trial Balances</span>
+                            <span class="skill-tag">Accounting Periods</span>
+                            <span class="skill-tag">Balance Sheets</span>
+                            <span class="skill-tag">UK FRS 102 Reporting Context</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exploring-bar">
+                    <span class="exploring-label">Currently Exploring</span>
+                    <p class="exploring-text">Strengthening Python development fundamentals and exploring practical ways AI capabilities can complement existing backend and full-stack software engineering workflows.</p>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- contact -->
-        <div class="section" id="contact">
+        <!-- Featured Projects -->
+        <section class="section section--subtle" id="projects" aria-labelledby="projects-heading">
             <div class="container">
-                <div class="col-md-12">
-                    <h4 class="sub-heading">06</h4>
-                    <h1 class="size-50">Contact Me</h1>
-                    <div class="h-50"></div>
+                <div class="section-header">
+                    <p class="section-eyebrow">03 · Selected Work</p>
+                    <h2 class="section-title" id="projects-heading">Featured Projects</h2>
+                    <p class="section-subtitle">Full-stack applications and academic projects built with ASP.NET Core, React, TypeScript, MongoDB, Python, and Django.</p>
                 </div>
-                <div class="col-md-4" data-aos="fade-up">
-                    <h3>Phone Number</h3>
-                    <p>+91 63036 26708</p>
-                    <h3>Email</h3>
-                    <p>devarapallistinath8@gmail.com</p>
-                    <h3>Social Network</h3>
-                    <ul class="social">
-                        <li><a href="https://www.linkedin.com/in/srinathdevarapalli/" target="_blank"><i class="ion-social-linkedin"></i></a></li>
-                        <li><a href="https://www.instagram.com/thisisrinath" target="_blank"><i class="ion-social-instagram"></i></a></li>
-                        <li><a href="https://github.com/srinath41"><i class="ion-social-github" id="github-icon-footer"></i></a></li>
-                        <li><a href="https://leetcode.com/u/srinathdev/"><i class="ion-code" id="github-icon-footer"></i></a></li>
-                    </ul>
-                    <div class="clearfix"></div>
-                    <div class="h-50"></div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Inspectra -->
+                    <article class="project-card">
+                        <button type="button" class="project-media" data-project-open="inspectra" aria-label="View screenshots for Inspectra — Code Review and Debugging Workspace">
+                            <img src="img/portfolio/inspectra-3.png" alt="Inspectra code editor workspace with integrated terminal output and analysis panel" loading="lazy" />
+                            <span class="project-media-hint">
+                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                    <circle cx="8.5" cy="8.5" r="1.5" />
+                                    <polyline points="21 15 16 10 5 21" />
+                                </svg>
+                                <span>3 Screenshots</span>
+                            </span>
+                        </button>
+                        <div class="project-body">
+                            <h3 class="project-title">Inspectra — Code Review &amp; Debugging Workspace</h3>
+                            <p class="project-desc">A full-stack code review and debugging workspace designed to organize projects, code review activity and development workflows.</p>
+                            <div class="project-stack" aria-label="Technologies used">
+                                <span class="stack-chip">ASP.NET Core</span>
+                                <span class="stack-chip">React</span>
+                                <span class="stack-chip">TypeScript</span>
+                                <span class="stack-chip">MongoDB</span>
+                                <span class="stack-chip">Python/FastAPI</span>
+                            </div>
+                            <ul class="project-points">
+                                <li>Developed an ASP.NET Core backend and React frontend.</li>
+                                <li>Worked with MongoDB-backed project data.</li>
+                                <li>Built project workflows, editor-oriented screens and execution-history views.</li>
+                                <li>Developed dashboard components and integrated frontend/backend application workflows.</li>
+                            </ul>
+                            <div class="project-footer">
+                                <a class="project-link project-link--primary" href="https://github.com/srinath41/Inspectra" target="_blank" rel="noopener noreferrer" aria-label="Inspectra source code on GitHub">
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    <span>Source Code</span>
+                                </a>
+                                <button type="button" class="project-link project-link--subtle" data-project-open="inspectra">Preview screenshots</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Team Project Management System -->
+                    <article class="project-card">
+                        <button type="button" class="project-media" data-project-open="team-pm" aria-label="View screenshots for Team Project Management System">
+                            <img src="img/portfolio/PMSystem6.png" alt="Team Project Management System projects overview dashboard" loading="lazy" />
+                            <span class="project-media-hint">
+                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                    <circle cx="8.5" cy="8.5" r="1.5" />
+                                    <polyline points="21 15 16 10 5 21" />
+                                </svg>
+                                <span>7 Screenshots</span>
+                            </span>
+                        </button>
+                        <div class="project-body">
+                            <h3 class="project-title">Team Project Management System</h3>
+                            <p class="project-desc">Full-stack project and task management platform featuring layered backend architecture, JWT authentication and role-based workflows.</p>
+                            <div class="project-stack" aria-label="Technologies used">
+                                <span class="stack-chip">ASP.NET Core</span>
+                                <span class="stack-chip">React</span>
+                                <span class="stack-chip">JWT</span>
+                                <span class="stack-chip">MongoDB</span>
+                            </div>
+                            <ul class="project-points">
+                                <li>Developed project and task management functionality.</li>
+                                <li>Implemented Repository-Service-Controller architecture.</li>
+                                <li>Integrated JWT authentication and role-based authorization.</li>
+                                <li>Developed REST APIs for projects, tasks and users.</li>
+                                <li>Built React dashboards with protected routes, Context API, filtering and sorting.</li>
+                            </ul>
+                            <div class="project-footer">
+                                <a class="project-link project-link--primary" href="https://github.com/srinath41/WebDev-Training-Capsitech" target="_blank" rel="noopener noreferrer" aria-label="Team Project Management System source code on GitHub">
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    <span>Source Code</span>
+                                </a>
+                                <button type="button" class="project-link project-link--subtle" data-project-open="team-pm">Preview screenshots</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Plant Disease Detection -->
+                    <article class="project-card">
+                        <button type="button" class="project-media" data-project-open="plant-disease" aria-label="View screenshots for Plant Disease Detection and Treatment Suggestion System">
+                            <img src="img/portfolio/PlantDoc.png" alt="Plant Disease Detection and Treatment Suggestion System web interface" loading="lazy" />
+                            <span class="project-media-hint">
+                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                    <circle cx="8.5" cy="8.5" r="1.5" />
+                                    <polyline points="21 15 16 10 5 21" />
+                                </svg>
+                                <span>8 Screenshots</span>
+                            </span>
+                        </button>
+                        <div class="project-body">
+                            <h3 class="project-title">Plant Disease Detection &amp; Treatment Suggestion System</h3>
+                            <p class="project-desc">Image classification web application identifying leaf diseases across five major crops and surfacing relevant treatment and prevention guidance.</p>
+                            <div class="project-stack" aria-label="Technologies used">
+                                <span class="stack-chip">Python</span>
+                                <span class="stack-chip">TensorFlow</span>
+                                <span class="stack-chip">Keras</span>
+                                <span class="stack-chip">CNN</span>
+                                <span class="stack-chip">OpenCV</span>
+                                <span class="stack-chip">Flask</span>
+                            </div>
+                            <ul class="project-points">
+                                <li>Developed image classification workflows for Corn, Cotton, Grape, Potato and Tomato.</li>
+                                <li>Used TensorFlow, Keras and OpenCV for image-processing and prediction.</li>
+                                <li>Integrated a JSON-based treatment and prevention suggestion component.</li>
+                                <li>Built a responsive web interface for image upload and result visualization.</li>
+                            </ul>
+                            <div class="project-footer">
+                                <a class="project-link project-link--primary" href="https://github.com/srinath41/Plant-Disease-Detection-System" target="_blank" rel="noopener noreferrer" aria-label="Plant Disease Detection System source code on GitHub">
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                    </svg>
+                                    <span>Source Code</span>
+                                </a>
+                                <button type="button" class="project-link project-link--subtle" data-project-open="plant-disease">Preview screenshots</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Little Lemon -->
+                    <article class="project-card">
+                        <button type="button" class="project-media" data-project-open="little-lemon" aria-label="View screenshots for Little Lemon Restaurant Application">
+                            <img src="img/portfolio/littlelemon.png" alt="Little Lemon Restaurant Application homepage" loading="lazy" />
+                            <span class="project-media-hint">
+                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                    <circle cx="8.5" cy="8.5" r="1.5" />
+                                    <polyline points="21 15 16 10 5 21" />
+                                </svg>
+                                <span>3 Screenshots</span>
+                            </span>
+                        </button>
+                        <div class="project-body">
+                            <h3 class="project-title">Little Lemon Restaurant Application</h3>
+                            <p class="project-desc">Django-based restaurant web application supporting dynamic menu browsing, table reservations and SQLite-backed data management.</p>
+                            <div class="project-stack" aria-label="Technologies used">
+                                <span class="stack-chip">Python</span>
+                                <span class="stack-chip">Django</span>
+                                <span class="stack-chip">HTML</span>
+                                <span class="stack-chip">CSS</span>
+                                <span class="stack-chip">SQLite</span>
+                            </div>
+                            <ul class="project-points">
+                                <li>Developed a Django-based restaurant application.</li>
+                                <li>Implemented menu and booking models using Django ORM.</li>
+                                <li>Created reservation workflows using ModelForms.</li>
+                                <li>Built responsive pages using Django templates and URL routing.</li>
+                            </ul>
+                            <div class="project-footer">
+                                <a class="project-link project-link--primary" href="https://iamsrinathdev.pythonanywhere.com/" target="_blank" rel="noopener noreferrer" aria-label="Little Lemon Restaurant Application live demo">
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                    <span>Live Demo</span>
+                                </a>
+                                <button type="button" class="project-link project-link--subtle" data-project-open="little-lemon">Preview screenshots</button>
+                            </div>
+                        </div>
+                    </article>
                 </div>
-                <div class="col-md-8" data-aos="fade-up">
-                    <form class="contact-bg" id="contact-form" name="contact" method="post" novalidate="novalidate">
-                        <input type="text" name="name" class="form-control" placeholder="Your Name" />
-                        <input type="email" name="email" class="form-control" placeholder="Your E-mail" />
-                        <input type="text" name="phone" class="form-control" placeholder="Phone Number" />
-                        <textarea name="message" class="form-control" placeholder="Your Message" style="height: 120px"></textarea>
-                        <button id="submit" type="submit" name="submit" class="btn btn-glance">Send</button>
-                        <div id="success">
-                            <p class="green textcenter">Your message was sent successfully! I will be in touch as soon as I can.</p>
+
+                <!-- Earlier Learning Projects (compact strip preserving existing valid links) -->
+                <div class="earlier-projects">
+                    <h3 class="earlier-title">Earlier Learning Projects</h3>
+                    <div class="earlier-grid">
+                        <div class="earlier-item">
+                            <span class="earlier-item-name">Word-World — Web Dictionary</span>
+                            <span class="earlier-item-tech">Python · Django · JSON · HTML · CSS</span>
+                            <div class="earlier-item-links">
+                                <a href="https://github.com/srinath41/Word-World" target="_blank" rel="noopener noreferrer" aria-label="Word-World source code on GitHub">Source Code</a>
+                            </div>
                         </div>
-                        <div id="error">
-                            <p>Something went wrong, try refreshing and submitting the form again.</p>
+                        <div class="earlier-item">
+                            <span class="earlier-item-name">View-Quest — Frontend Quiz App</span>
+                            <span class="earlier-item-tech">HTML · CSS · JavaScript · Bootstrap</span>
+                            <div class="earlier-item-links">
+                                <a href="https://github.com/srinath41/ViewQuest" target="_blank" rel="noopener noreferrer" aria-label="View-Quest source code on GitHub">Source Code</a>
+                                <a href="https://srinath41.github.io/ViewQuest/" target="_blank" rel="noopener noreferrer" aria-label="View-Quest live demo">Live Demo</a>
+                            </div>
                         </div>
+                        <div class="earlier-item">
+                            <span class="earlier-item-name">WeatherApp</span>
+                            <span class="earlier-item-tech">React.js · JavaScript · OpenWeatherMap API</span>
+                            <div class="earlier-item-links">
+                                <a href="https://github.com/srinath41/WeatherApp" target="_blank" rel="noopener noreferrer" aria-label="WeatherApp source code on GitHub">Source Code</a>
+                                <a href="https://srinath41.github.io/WeatherApp/" target="_blank" rel="noopener noreferrer" aria-label="WeatherApp live demo">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section section--compact" id="education" aria-labelledby="education-heading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">04 · Background</p>
+                    <h2 class="section-title" id="education-heading">Education</h2>
+                </div>
+
+                <div class="education-grid">
+                    <article class="edu-item">
+                        <p class="edu-date">May 2025</p>
+                        <h3 class="edu-school">NRI Institute of Technology</h3>
+                        <p class="edu-degree">B.Tech – Computer Science Engineering</p>
+                        <div class="edu-meta">
+                            <span class="edu-score">CGPA: 8.5/10</span>
+                            <span>Vijayawada, Andhra Pradesh, India</span>
+                        </div>
+                    </article>
+
+                    <article class="edu-item">
+                        <p class="edu-date">May 2021</p>
+                        <h3 class="edu-school">Sri Chaitanya Junior College</h3>
+                        <p class="edu-degree">Intermediate – MPC</p>
+                        <div class="edu-meta">
+                            <span class="edu-score">Percentage: 95.4%</span>
+                            <span>Vijayawada, Andhra Pradesh, India</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="section section--subtle section--compact" id="certifications" aria-labelledby="certifications-heading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">05 · Credentials</p>
+                    <h2 class="section-title" id="certifications-heading">Certifications</h2>
+                    <p class="section-subtitle">Selected relevant certifications and training programs, with verification links where available.</p>
+                </div>
+
+                <ul class="cert-list">
+                    <li class="cert-row">
+                        <div>
+                            <h3 class="cert-title">
+                                <a href="https://coursera.org/share/88c665c7e8247d14c9ad0a82a49e63b9" target="_blank" rel="noopener noreferrer">
+                                    <span>Meta — Django Web Framework</span>
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                </a>
+                            </h3>
+                            <p class="cert-meta">Meta / Coursera · Issued August 2024</p>
+                        </div>
+                        <div class="cert-action">
+                            <a class="cert-preview-btn" href="https://coursera.org/share/88c665c7e8247d14c9ad0a82a49e63b9" target="_blank" rel="noopener noreferrer" aria-label="Verify Meta Django Web Framework certificate">Verify</a>
+                        </div>
+                    </li>
+
+                    <li class="cert-row">
+                        <div>
+                            <h3 class="cert-title">
+                                <a href="https://www.linkedin.com/learning/certificates/1faf1f2bdf719519aac9f72d07e16314854b2e53a7ebaab96c970eb69d3801aa" target="_blank" rel="noopener noreferrer">
+                                    <span>Career Essentials in Generative AI</span>
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                </a>
+                            </h3>
+                            <p class="cert-meta">Microsoft and LinkedIn Learning · Issued May 2024</p>
+                        </div>
+                        <div class="cert-action">
+                            <a class="cert-preview-btn" href="https://www.linkedin.com/learning/certificates/1faf1f2bdf719519aac9f72d07e16314854b2e53a7ebaab96c970eb69d3801aa" target="_blank" rel="noopener noreferrer" aria-label="Verify Career Essentials in Generative AI certificate">Verify</a>
+                        </div>
+                    </li>
+
+                    <li class="cert-row">
+                        <div>
+                            <h3 class="cert-title">HackerRank Certifications</h3>
+                            <p class="cert-meta">Verified skill assessments</p>
+                            <div class="cert-sublinks">
+                                <a class="cert-chip-link" href="https://www.hackerrank.com/certificates/56a0e2214e30" target="_blank" rel="noopener noreferrer" aria-label="Verify HackerRank Java (Basic) certificate">
+                                    <span>Java Basics</span>
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                </a>
+                                <a class="cert-chip-link" href="https://www.hackerrank.com/certificates/ca4c192bcacc" target="_blank" rel="noopener noreferrer" aria-label="Verify HackerRank Python (Basic) certificate">
+                                    <span>Python</span>
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                </a>
+                                <span class="cert-chip-link cert-chip-link--static" title="Verification URL not yet linked">Problem Solving</span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="cert-row">
+                        <div>
+                            <h3 class="cert-title">Wipro TalentNext — Java Full Stack</h3>
+                            <p class="cert-meta">Wipro TalentNext · May–September 2024 · Successfully completed all four milestone examinations</p>
+                        </div>
+                        <div class="cert-action">
+                            <span class="badge badge--completed">Completed</span>
+                            <button
+                                type="button"
+                                class="cert-preview-btn"
+                                data-cert-preview="img/certifications/Wipro TalentNext  Java Full Stack.jpg"
+                                data-cert-title="Wipro TalentNext — Java Full Stack"
+                                data-cert-sub="Completed May–September 2024 · Certificate dated 07-Oct-2024">
+                                View Certificate
+                            </button>
+                        </div>
+                    </li>
+
+                    <li class="cert-row">
+                        <div>
+                            <h3 class="cert-title">
+                                <a href="https://www.credly.com/badges/211e7e6d-d0d1-429a-a207-e7c393fc6608/public_url" target="_blank" rel="noopener noreferrer">
+                                    <span>Microsoft Certified: Azure Data Engineer Associate</span>
+                                    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                </a>
+                            </h3>
+                            <p class="cert-meta">Microsoft · Expired January 31, 2024</p>
+                        </div>
+                        <div class="cert-action">
+                            <span class="badge badge--expired">Expired</span>
+                            <a class="cert-preview-btn" href="https://www.credly.com/badges/211e7e6d-d0d1-429a-a207-e7c393fc6608/public_url" target="_blank" rel="noopener noreferrer" aria-label="View expired Azure Data Engineer Associate badge on Credly">View Badge</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Achievements & Personal Activities -->
+        <section class="section section--compact" id="activities" aria-labelledby="activities-heading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">06 · Beyond Work</p>
+                    <h2 class="section-title" id="activities-heading">Achievements &amp; Personal Activities</h2>
+                </div>
+
+                <div class="activities-grid">
+                    <div class="activity-item">
+                        <div class="activity-header">
+                            <h3 class="activity-title">
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="8" r="6" />
+                                    <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                                </svg>
+                                <span>LeetCode</span>
+                            </h3>
+                            <a class="activity-link" href="https://leetcode.com/u/srinathdev/" target="_blank" rel="noopener noreferrer">View Profile</a>
+                        </div>
+                        <p class="activity-text">Earned the 100 Days Badge. Solved 195 problems during 2024 across Easy, Medium and Hard categories.</p>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-header">
+                            <h3 class="activity-title">
+                                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                    <polygon points="23 7 16 12 23 17 23 7" />
+                                    <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+                                </svg>
+                                <span>Weekend Vibes Telugu</span>
+                            </h3>
+                        </div>
+                        <p class="activity-text">Personal Telugu travel and temple-focused content creation channel. Activities include video editing, scripting, storytelling and digital content production.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section--subtle" id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">07 · Get in Touch</p>
+                    <h2 class="section-title" id="contact-heading">Contact</h2>
+                    <p class="section-subtitle">Open to discussing software engineering roles, full-stack projects, and technical collaboration.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div>
+                        <ul class="contact-info-list">
+                            <li class="contact-info-item">
+                                <span class="contact-icon-box" aria-hidden="true">
+                                    <svg class="icon" viewBox="0 0 24 24">
+                                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                                        <polyline points="22,6 12,13 2,6" />
+                                    </svg>
+                                </span>
+                                <div>
+                                    <p class="contact-label">Email</p>
+                                    <a class="contact-value" href="mailto:devarapallisrinath8@gmail.com">devarapallisrinath8@gmail.com</a>
+                                </div>
+                            </li>
+                            <li class="contact-info-item">
+                                <span class="contact-icon-box" aria-hidden="true">
+                                    <svg class="icon" viewBox="0 0 24 24">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                    </svg>
+                                </span>
+                                <div>
+                                    <p class="contact-label">Phone</p>
+                                    <a class="contact-value" href="tel:+916303626708">+91 6303626708</a>
+                                </div>
+                            </li>
+                            <li class="contact-info-item">
+                                <span class="contact-icon-box" aria-hidden="true">
+                                    <svg class="icon" viewBox="0 0 24 24">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                </span>
+                                <div>
+                                    <p class="contact-label">Location</p>
+                                    <p class="contact-value">Jodhpur, Rajasthan, India</p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="contact-socials" aria-label="Social profiles">
+                            <a class="social-pill" href="https://linkedin.com/in/srinathdevarapalli" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                    <rect x="2" y="9" width="4" height="12" />
+                                    <circle cx="4" cy="4" r="2" />
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a class="social-pill" href="https://github.com/srinath41" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                                </svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a class="social-pill" href="https://leetcode.com/u/srinathdev/" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="16 18 22 12 16 6" />
+                                    <polyline points="8 6 2 12 8 18" />
+                                </svg>
+                                <span>LeetCode</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form" name="contact" method="post" novalidate>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="contact-name">Name</label>
+                                <input id="contact-name" type="text" name="name" autocomplete="name" placeholder="Your name" required />
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-email">Email</label>
+                                <input id="contact-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-phone">Phone (optional)</label>
+                            <input id="contact-phone" type="tel" name="phone" autocomplete="tel" placeholder="+91 ..." />
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button id="contactSubmit" type="submit" class="btn btn--primary">Send Message</button>
+                        <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
                     </form>
+                </div>
+            </div>
+        </section>
+    </main>
 
-                    <script>
-                        const form = document.getElementById("contact-form");
-                        form.addEventListener("submit", formSubmit);
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Sai Srinath Devarapalli. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://srinath41.github.io/portfolio/">Portfolio</a>
+                <a href="https://github.com/srinath41" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/srinathdevarapalli" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="#home">Back to top</a>
+            </div>
+        </div>
+    </footer>
 
-                        function formSubmit(e) {
-                            e.preventDefault();
-                            const formData = new FormData(e.target);
-                            const name = formData.get('name');
-                            const email = formData.get('email');
-                            const message = formData.get('message');
+    <!-- Project Screenshot Carousel Modal -->
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle" aria-hidden="true">
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" id="projectModalClose" aria-label="Close project preview">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <div class="modal-layout">
+                <div class="modal-media">
+                    <div class="carousel-track" id="carouselTrack"></div>
+                    <span class="carousel-counter" id="carouselCounter">1 / 1</span>
+                    <button type="button" class="carousel-arrow carousel-prev" id="carouselPrev" aria-label="Previous screenshot">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6" />
+                        </svg>
+                    </button>
+                    <button type="button" class="carousel-arrow carousel-next" id="carouselNext" aria-label="Next screenshot">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                    </button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                </div>
+                <div class="modal-details">
+                    <h3 class="modal-title" id="modalProjectTitle"></h3>
+                    <p class="modal-desc" id="modalProjectDesc"></p>
 
-                            if (!name || !email || !message) {
-                                alert("Please fill in all the required fields (name, email, and message).");
-                                return;
-                            }
-                            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                            if (!emailPattern.test(email)) {
-                                alert("Please enter a valid email address.");
-                                return;
-                            }
+                    <p class="modal-section-label">Technologies</p>
+                    <div class="project-stack" id="modalProjectTech"></div>
 
-                            fetch("https://getform.io/f/bpjmkdxb", {
-                                method: "POST",
-                                body: formData,
-                                headers: { "Accept": "application/json" },
-                            })
-                            .then(response => {
-                                $('#contact :input').attr('disabled', 'disabled');
-                                $('#contact').fadeTo("slow", 1, function () {
-                                    $(this).find(':input').attr('disabled', 'disabled');
-                                    $(this).find('label').css('cursor', 'default');
-                                    $('#success').fadeIn();
-                                });
-                            })
-                            .catch(error => {
-                                $('#contact').fadeTo("slow", 1, function () {
-                                    $('#error').fadeIn();
-                                });
-                            });
-                        }
-                    </script>
+                    <p class="modal-section-label">Key Contributions</p>
+                    <ul class="project-points" id="modalProjectHighlights"></ul>
+
+                    <div class="modal-actions">
+                        <a id="modalProjectGithub" href="#" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary">Source Code</a>
+                        <a id="modalProjectDemo" href="#" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary">Live Demo</a>
+                    </div>
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- jQuery -->
-        <script src="js/jquery.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script src="js/plugins.js"></script>
-        <script src="js/aos.js"></script>
-        <script src="js/jquery.form.js"></script>
-        <script src="js/jquery.validate.min.js"></script>
-        <script src="js/custom.js"></script>
+    <!-- Certificate Image Preview Modal -->
+    <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog--compact">
+            <button type="button" class="modal-close" id="certModalClose" aria-label="Close certificate preview">
+                <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <div class="cert-modal-header">
+                <h3 id="certModalTitle">Certificate</h3>
+                <p id="certModalSub"></p>
+            </div>
+            <div class="cert-modal-body">
+                <img id="certModalImg" src="" alt="" />
+            </div>
+        </div>
+    </div>
+
+    <script src="js/custom.js"></script>
 </body>
+
 </html>
